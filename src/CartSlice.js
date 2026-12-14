@@ -22,6 +22,9 @@ let cartSlice = createSlice({
         state.splice(itemindex, 1);
       }
     },
+    clearCart: () => {
+      return [];
+    },
     incrementQuantity: (state, action) => {
   let itemindex = state.findIndex(
     (item) => item.name === action.payload.name
@@ -45,5 +48,5 @@ decrementQuantity: (state, action) => {
     }
 });
 
-export const {addToCart, removeFromCart, incrementQuantity, decrementQuantity} = cartSlice.actions; 
+export const {addToCart, removeFromCart, clearCart, incrementQuantity, decrementQuantity} = cartSlice.actions; 
 export default cartSlice.reducer

@@ -2,7 +2,7 @@ import React from "react";
 import { useSelector, useDispatch } from "react-redux";
 import "./Cart.css";
 import { ToastContainer } from "react-toastify";
-import { decrementQuantity, incrementQuantity, removeFromCart } from "./CartSlice";
+import { clearCart, decrementQuantity, incrementQuantity, removeFromCart } from "./CartSlice";
 import { toast } from "react-toastify";
 
 function Cart() {
@@ -30,15 +30,29 @@ function Cart() {
             <button onClick={() => {dispatch(removeFromCart(item));toast.error(`Product ${item.name} removed from cart successfully!`);}}>  
                 Remove
               </button>
-             <button onClick={() => {dispatch(incrementQuantity(item))}}>
-                +
-             </button>
-             <button onClick={() => {dispatch(decrementQuantity(item))}}>
-                -
-             </button>
+            <button onClick={() => {
+  dispatch(incrementQuantity(item));
+  toast.success(`${item.name} quantity increased!`);
+}}>
+  +
+</button>
+
+<button onClick={() => {
+  dispatch(decrementQuantity(item));
+  toast.warning(`${item.name} quantity decreased!`);
+}}>
+  -
+</button>
+
           </div>
         ))
       )}
+       <button onClick={() => {
+            dispatch(clearCart());
+            toast.info("Cart cleared successfully!");
+          }}>
+            Clear Cart
+          </button>
     </div>
   );
 }
