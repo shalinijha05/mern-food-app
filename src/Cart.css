@@ -1,0 +1,88 @@
+
+/* Main Cart Container */
+.cart-container {
+  width: 85%;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #f8f9fa;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Cart Heading */
+.cart-container h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 30px;
+  font-size: 30px;
+}
+
+/* Empty Cart Message */
+.cart-container h2 {
+  text-align: center;
+  color: #777;
+  padding: 30px;
+}
+
+/* Individual Cart Item */
+.cart-item {
+  background-color: white;
+  padding: 20px 25px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  border-left: 5px solid #3498db;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover Effect */
+.cart-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+}
+
+/* Product Details */
+.cart-item h3 {
+  color: #34495e;
+  font-size: 17px;
+  margin: 10px 0;
+}
+
+/* Remove Button */
+.cart-item button {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* Button Hover */
+.cart-item button:hover {
+  background-color: #c0392b;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .cart-container {
+    width: 90%;
+    padding: 15px;
+  }
+
+  .cart-container h1 {
+    font-size: 23px;
+  }
+
+  .cart-item {
+    padding: 15px;
+  }
+
+  .cart-item h3 {
+    font-size: 15px;
+  }
+}

@@ -1,0 +1,79 @@
+
+/* Global Styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  background-color: #f5f6fa;
+}
+
+/* Navigation Menu */
+nav {
+  background: linear-gradient(135deg, #1e272e, #2c3e50);
+  padding: 20px 35px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Navigation Links */
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: 500;
+  padding: 10px 15px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+nav a:hover {
+  background-color: #27ae60;
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* Cart Link */
+nav a:last-child {
+  margin-left: auto;
+  background-color: #e67e22;
+  color: white;
+  font-weight: bold;
+  border-radius: 25px;
+  padding: 10px 22px;
+}
+
+nav a:last-child:hover {
+  background-color: #d35400;
+}
+
+/* Page Content */
+.page-container {
+  padding: 30px;
+  text-align: center;
+}
+
+/* Responsive Menu */
+@media (max-width: 600px) {
+  nav {
+    padding: 15px;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  nav a {
+    font-size: 14px;
+    padding: 8px 10px;
+  }
+
+  nav a:last-child {
+    margin-left: 0;
+  }
+}
